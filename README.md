@@ -1,6 +1,6 @@
 # 🐄 SMART COW TRACKER
 
-**Smart Cow Tracker** คือแอปพลิเคชัน React Native ยุคใหม่สำหรับการจัดการฟาร์มวัว ออกแบบมาเพื่อช่วยเกษตรกรจัดการข้อมูลวัว ประวัติการรักษ, แผนการสัตวแพทย์, และทีมผู้ช่วย อย่างมีประสิทธิภาพ
+**Smart Cow Tracker** คือแอปพลิเคชัน React Native สำหรับการจัดการฟาร์มวัว ออกแบบมาเพื่อช่วยเกษตรกรจัดการข้อมูลวัว ประวัติการรักษ, แผนการสัตวแพทย์, และทีมผู้ช่วย อย่างมีประสิทธิภาพ
 
 ---
 
@@ -189,12 +189,6 @@ ACRUX/
 
 ---
 
-## 📄 License
-
-โปรเจคนี้ใช้ใบอนุญาต **MIT License** - ดูไฟล์ [LICENSE](LICENSE) สำหรับรายละเอียด
-
----
-
 ## 👤 Author
 
 **Witchakorn Thokul**
@@ -209,12 +203,6 @@ ACRUX/
 - เปิด [Issue](https://github.com/WitchakornThokul/ACRUX/issues)
 - ทำการติดต่อทางอีเมล
 - ดูที่ [Discussion](https://github.com/WitchakornThokul/ACRUX/discussions)
-
----
-
-## 🙏 ขอบคุณ
-
-ขอบคุณ Expo, React Native, และ Firebase ที่ทำให้โปรเจคนี้เป็นไปได้!
 
 ---
 
